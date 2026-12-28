@@ -1,0 +1,324 @@
+{
+ "title": "Sounds done. Go look: it's not",
+ "panels": [
+  {
+   "label": "Call out",
+   "caption": "Told to take a bath",
+   "note": "hear an answer, believe it",
+   "art": [
+    {
+     "type": "rect",
+     "at": [
+      90,
+      100,
+      170,
+      290
+     ]
+    },
+    {
+     "type": "line",
+     "points": [
+      [
+       232,
+       250
+      ],
+      [
+       244,
+       251
+      ]
+     ],
+     "width": 6
+    },
+    {
+     "type": "line",
+     "points": [
+      [
+       280,
+       186
+      ],
+      [
+       318,
+       170
+      ]
+     ]
+    },
+    {
+     "type": "line",
+     "points": [
+      [
+       280,
+       201
+      ],
+      [
+       318,
+       202
+      ]
+     ]
+    },
+    {
+     "type": "line",
+     "points": [
+      [
+       280,
+       215
+      ],
+      [
+       318,
+       230
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": [
+      342,
+      212
+     ],
+     "text": "\"All done!\""
+    }
+   ]
+  },
+  {
+   "label": "Go look",
+   "caption": "Nobody has bathed",
+   "note": "more lego, then a pause to answer you",
+   "art": [
+    {
+     "type": "rect",
+     "at": [
+      80,
+      350,
+      137,
+      40
+     ]
+    },
+    {
+     "type": "rect",
+     "at": [
+      88,
+      340,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      122,
+      340,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      156,
+      340,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      190,
+      340,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      227,
+      350,
+      101,
+      40
+     ]
+    },
+    {
+     "type": "rect",
+     "at": [
+      235,
+      340,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      268,
+      340,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      301,
+      340,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      355,
+      350,
+      68,
+      40
+     ]
+    },
+    {
+     "type": "rect",
+     "at": [
+      363,
+      340,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      397,
+      340,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      115,
+      297,
+      102,
+      42
+     ]
+    },
+    {
+     "type": "rect",
+     "at": [
+      123,
+      287,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      156,
+      287,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      190,
+      287,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      148,
+      246,
+      69,
+      41
+     ]
+    },
+    {
+     "type": "rect",
+     "at": [
+      157,
+      236,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      191,
+      236,
+      18,
+      10
+     ],
+     "width": 2.5
+    },
+    {
+     "type": "rect",
+     "at": [
+      467,
+      210,
+      96,
+      170
+     ]
+    },
+    {
+     "type": "rect",
+     "at": [
+      482,
+      234,
+      45,
+      23
+     ]
+    },
+    {
+     "type": "rect",
+     "at": [
+      506,
+      272,
+      45,
+      23
+     ]
+    },
+    {
+     "type": "rect",
+     "at": [
+      482,
+      309,
+      45,
+      23
+     ]
+    },
+    {
+     "type": "line",
+     "points": [
+      [
+       501,
+       364
+      ],
+      [
+       531,
+       364
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": "Same with AI. Say what \"done\" means before you hand off"
+}
