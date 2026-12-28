@@ -18,7 +18,13 @@ Clone the repository into your Claude Code skills folder:
 git clone https://github.com/quando1910/hand-drawn-explainer ~/.claude/skills/hand-drawn-explainer
 ```
 
-Then ask Claude for a sketch-style infographic, for example: "Draw a before/after explainer about code review."
+Then start a new session and call the skill by name:
+
+```text
+/hand-drawn-explainer draw a before/after about code review
+```
+
+The skill runs only when you call it. To let Claude start it on its own, remove `disable-model-invocation: true` from `SKILL.md`.
 
 ## Run the script directly
 

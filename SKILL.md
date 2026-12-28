@@ -1,6 +1,7 @@
 ---
 name: hand-drawn-explainer
 description: Draws hand-drawn style infographics (cream paper, mono font, wobbly navy and brick-red frames) that contrast or explain one idea. Use for sketch-style post illustrations, before/after, or heard/saw comparisons.
+disable-model-invocation: true
 ---
 
 # Hand-drawn explainer
